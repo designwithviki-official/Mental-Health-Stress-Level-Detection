@@ -15,7 +15,7 @@ st.set_page_config(
     layout="wide",
 )
 
-EXCEL_FILE = "Stress_Dataset_20000_Imbalanced_2.xlsx"
+EXCEL_FILE = "Stress_Dataset_20000_Imbalanced.xlsx"
 SHEET_NAME = "Dataset"
 
 
